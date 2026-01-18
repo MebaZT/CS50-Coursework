@@ -1,0 +1,14 @@
+black
+cowsay
+emoji
+inflect
+matplotlib
+numpy
+Pillow
+pyfiglet
+pytest
+requests
+scipy
+tabulate
+fpdf2
+validator-collection
